@@ -64,7 +64,7 @@ I am an **Aspiring Software Developer** specializing in Python, Django, and Full
 </p>
 
 ---
-
+<!--
 ## 🚀 Featured Projects
 
 ### 📌 Project Title 1 (e.g., E-Commerce Platform / Blog App)
@@ -78,6 +78,7 @@ I am an **Aspiring Software Developer** specializing in Python, Django, and Full
 * **Links:** [📁 GitHub Repository](https://github.com/eshu1223)
 
 ---
+-->
 
 ## 📊 GitHub Analytics
 
